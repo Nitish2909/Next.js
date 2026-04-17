@@ -1,0 +1,121 @@
+# What is Next.js ?
+**React-based Open-Source Full-Stack Framework**: For building fast, production-ready web.
+**Hybrid Rendering**: SSR, SSG, ISR, CSR support.
+**Developer-friendly**: Simplified routing, built-in optimizations.
+**Developed By**: Vercel
+
+## Difference Between React.js and Next.js :
+
+**1. React**:
+
+```bash
+1. A frontend library used to build UI components.
+
+2. React uses external library like "react-router-dom" for Routing.
+
+3. React Support only Client Side Rendering(CSR).Means Page loads in browser -> slower first load.
+
+4. React does not have backend . Need Express / Node separately
+
+5. React have weak SEO(Search Engine Optimization)
+
+6. In React File Structure is Flexible (you decide structure).
+```
+
+**2. Next.js**:
+
+```bash
+1. A full-stack framework built on React with extra features like routing, backend, and optimization.
+
+2. In Next.js Roting is on file based.Means Routing is automatic in next.js
+
+3. Next.js Supports SSR (Server Side Rendering), SSG (Static Site Generation), ISR
+
+4. Next.js have Built-in API routes. Means Backend + frontend in one project.
+
+5. Next.js have Strong SEO(Search Engine Optimization). Means Better ranking on Google.
+
+6. In Next.js File Structure is Fixed.
+
+```
+
+# Routing in Next.js :
+Routing in Next.js is a built-in, file-based system that automatically maps URLs to files and folders, making navigation simple, fast, and efficient without extra libraries.
+<br>
+No need to manually define routes, Everything works based on files and folders
+<br>
+In Simple understanding "In Next.js, your file structure decides your website’s URLs."
+
+**In Simple Words we can say that The file you create inside the app or pages folder becomes a route (URL) automatically. **
+<br>
+
+<b>Example</b>
+
+```bash
+app/about/page.js -> /about
+app/contact/page.js -> /contact
+
+
+app/
+ ├── page.js        -> "/"
+ ├── about/
+ │     └── page.js  -> "/about"
+
+
+//Here app is a folder that is the main working folder in next.js
+   //about is also a folder that is created in app folder.
+     //page.js is a file that is created in about folder, so /about is a routes for about page 
+
+
+```
+
+**Navigation Between Pages**:
+
+Use Link component from next.js
+
+```bash
+
+import Link from 'next/link';
+
+<Link href="/about">Go to About</Link>
+
+```
+
+**Types of Routing in Next.js**
+
+<b>1. Basic Routing :</b>
+
+```bash
+
+//folder structure
+
+app/
+ ├── page.js        -> "/"
+ ├── about/
+ │     └── page.js  -> "/about"
+
+
+ //Example:
+
+ // app/about/page.js
+export default function About() {
+  return <h1>About Page</h1>;
+}
+
+```
+<b>2. Nested Routing :</b>
+
+```bash
+app/
+ ├── dashboard/
+ │     ├── page.js         -> "/dashboard"
+ │     ├── settings/
+ │     │     └── page.js   -> "/dashboard/settings"
+
+
+```
+
+
+
+
+
