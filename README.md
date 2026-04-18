@@ -114,6 +114,56 @@ app/
 
 
 ```
+<b>3. Dynamic Routing :</b>
+<br>
+Dynamic Routing allows you to create routes (URLs) that change based on data (like IDs, names, etc.).
+<br>
+
+<b>How it Works :</b>
+
+```bash
+//1. You use square brackets [ ] in folder names. For Example
+
+app/blog/[id]/page.js
+
+Here, app is a folder that is alrady created at the time of next.js project is created.
+
+blog is a also a folder taht is created under app folder.
+
+[id] is a also a folder that is created under blog folder for Dynamic routing.
+
+page.js is a file that is created under [id] folder. where the code is written.
+
+
+
+// 2. Code Example:
+
+export default function Blog({ params }) {
+  return <h1>Blog ID: {params.id}</h1>;
+}
+
+
+// 3. URL Output:
+/blog/1 -> Blog ID: 1
+/blog/100 -> Blog ID: 100
+
+Same file handles all IDs
+
+
+
+// 4. Real-Life Use Cases
+
+Dynamic routing is used for:
+
+Product pages -> /product/101
+User profiles -> /user/nitish
+Blog posts -> /blog/react-hooks
+
+```
+
+
+
+
 
 
 
