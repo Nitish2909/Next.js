@@ -160,6 +160,35 @@ User profiles -> /user/nitish
 Blog posts -> /blog/react-hooks
 
 ```
+# Route groups in next.js:
+Route Groups are used to organize files and folders without affecting the URL.
+<br>
+In simple word we can say that Normally, folder names become part of the URL.
+But with route groups, you can group files just for structure, and the folder name will NOT appear in the URL.
+<br>
+
+<b>we can create route group by using  parentheses ( ) in folder name.</b>
+
+<br>
+
+Example:
+
+```bash
+app/
+ ├── (auth)/
+ │     ├── login/
+ │     │     └── page.js
+ │     ├── signup/
+ │           └── page.js
+
+
+
+ // url : /login
+          /signup
+
+
+```
+
 
 
 
