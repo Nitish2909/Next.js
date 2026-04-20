@@ -192,6 +192,24 @@ app/
 Rendering paradigms in Next.js define how and when your web pages are generated and delivered to the user. Understanding them is key to building fast, SEO-friendly, and dynamic applications.
 <br>
 
+# 1. Server-Side Rendering (SSR) :
+Server-Side Rendering (SSR) is a rendering technique where a web page is generated on the server every time a user requests it, and the fully prepared HTML is sent to the browser.
+<br>
+
+<b>How SSR Works :</b>
+
+```bash
+1.User visits a page (e.g., /dashboard).
+
+2. Server runs code and fetches data.
+
+3. HTML is generated on the server
+
+4. HTML is sent to browser.
+
+4. React hydrates the page (adds interactivity)
+
+```
 
 
 
