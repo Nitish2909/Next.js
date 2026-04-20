@@ -188,6 +188,10 @@ app/
 
 
 ```
+# Rendering paradigms in Next.js :
+Rendering paradigms in Next.js define how and when your web pages are generated and delivered to the user. Understanding them is key to building fast, SEO-friendly, and dynamic applications.
+<br>
+
 
 
 
