@@ -47,6 +47,15 @@ No need to manually define routes, Everything works based on files and folders
 In Simple understanding "In Next.js, your file structure decides your website’s URLs."
 
 **In Simple Words we can say that The file you create inside the app or pages folder becomes a route (URL) automatically. **
+
+<b>Always Remember that when you want to create a page in any folder make sure that page name is always "page"</b>
+
+```bash
+like this
+  
+  if folder name is about than page name is page.tsx
+```
+
 <br>
 
 <b>Example</b>
